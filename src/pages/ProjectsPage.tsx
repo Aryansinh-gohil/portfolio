@@ -10,10 +10,8 @@ type FilterOption = 'All' | ProjectCategory;
 
 const FILTER_OPTIONS: FilterOption[] = [
   'All',
-  'Microservices',
   'Full-Stack',
-  'REST APIs',
-  'Cloud & DevOps',
+  'REST APIs'
 ];
 
 export function ProjectsPage() {

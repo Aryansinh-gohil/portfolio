@@ -40,7 +40,11 @@ export const portfolioConfig: PortfolioConfig = {
       category: 'Full-Stack',
       thumbnailUrl: 'https://res.cloudinary.com/ruci1mpn/image/upload/v1796415403/Screenshot_2026-12-05_014545.png',
       githubUrl: 'https://github.com/Aryansinh-gohil/yt-analyzer',
+<<<<<<< HEAD
       liveDemoUrl: 'https://analyze-yt-aryansinh.vercel.app',
+=======
+      liveDemoUrl: 'https://aryansinhgohil.vercel.app',
+>>>>>>> 64ef07f (portfolio v:1.0.2)
       status: 'Published',
       developmentDate: 'December 2026',
       pinned: true,
